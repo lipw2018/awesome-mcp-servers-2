@@ -521,6 +521,7 @@ A growing set of community-developed and maintained servers demonstrates various
 - **[Time](https://github.com/TheoBrigitte/mcp-time)** - MCP server which provides utilities to work with time and dates, with natural language, multiple formats and timezone convertion capabilities.
 - **[Tmux](https://github.com/nickgnd/tmux-mcp)** - Interact with your Tmux sessions, windows and pane, execute commands in tmux panes and retrieve result.
 - **[Todoist](https://github.com/stanislavlysenko0912/todoist-mcp-server)** - Full implementation of Todoist Rest API for MCP server
+- **[ToolResolve](https://github.com/lipw2018/toolresolve-mcp)** - Zero-dependency Node.js stdio MCP server for local developer & security utilities: RFC 7208 SPF/DMARC audits, Base64URL/JWT inspection, RFC 9562 UUIDv7 generation, Unix timestamp conversion, and LLM token API cost estimation.
 - **[Trello](https://github.com/m0xai/trello-mcp-server)** - Trello integration for working with boards, lists in boards and cards in lists.
 - **[Trello MCP](https://github.com/kocakli/Trello-Desktop-MCP)** - Trello Desktop MCP server that enables Claude Desktop to interact with Trello boards, cards, lists, and team members through natural language commands.
 - **[Terragrunt-Docs](https://github.com/Excoriate/mcp-terragrunt-docs)** - Terragrunt documentation always up to date.
